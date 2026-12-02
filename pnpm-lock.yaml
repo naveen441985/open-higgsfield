@@ -40,7 +40,7 @@ importers:
         specifier: ^5.9.2
         version: 5.9.3
 
-packages:
+packages: ['.']
 
   '@emnapi/runtime@1.11.3':
     resolution: {integrity: sha512-Xz4Tpyki7XyrpbUK1jR1AhdAdaXyhhY4lZ3neLodmhpuWfy2PAQN5B46sAiU4liOXGLkHypn/qU+jvfWSCYYLA==}
